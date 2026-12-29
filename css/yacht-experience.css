@@ -1,0 +1,344 @@
+﻿:root {
+    --lv-obsidian: #101214;
+    --lv-graphite: #252A2C;
+    --lv-champagne: #B18A57;
+    --lv-ivory: #D8D3C9;
+}
+
+.yacht-experience {
+    position: relative;
+    background: var(--lv-obsidian);
+    color: var(--lv-ivory);
+    isolation: isolate;
+}
+
+.yacht-stage {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    min-height: 600px;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 60% 45%, #263039, #101214 65%);
+}
+
+#yacht-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    touch-action: pan-y;
+}
+
+.yacht-overlay {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+        linear-gradient(90deg,
+            rgba(8,10,12,.88),
+            rgba(8,10,12,.35) 45%,
+            transparent 80%),
+        linear-gradient(0deg,
+            rgba(8,10,12,.35),
+            transparent 45%);
+}
+
+.yacht-intro {
+    position: absolute;
+    z-index: 2;
+    top: 23%;
+    left: 7%;
+    max-width: 490px;
+    pointer-events: none;
+}
+
+.yacht-label {
+    color: var(--lv-champagne);
+    font-size: 10px;
+    letter-spacing: .24em;
+}
+
+.yacht-intro h2 {
+    font-size: clamp(42px, 6vw, 78px);
+    line-height: .98;
+    font-weight: 400;
+    letter-spacing: -.045em;
+    margin: 25px 0;
+    color: #eeeae3;
+}
+
+.yacht-intro h2 em {
+    color: var(--lv-champagne);
+    font-style: normal;
+}
+
+.yacht-intro p {
+    max-width: 380px;
+    color: rgba(216,211,201,.8);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.yacht-scroll {
+    margin-top: 45px;
+    color: var(--lv-champagne);
+    font-size: 10px;
+    letter-spacing: .2em;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.yacht-scroll span {
+    height: 1px;
+    width: 45px;
+    background: var(--lv-champagne);
+}
+
+.yacht-caption {
+    position: absolute;
+    right: 7%;
+    bottom: 12%;
+    z-index: 2;
+    max-width: 270px;
+    text-align: right;
+    pointer-events: none;
+}
+
+.yacht-caption span {
+    font-size: 10px;
+    color: var(--lv-champagne);
+    letter-spacing: .2em;
+}
+
+.yacht-caption h3 {
+    font-size: 30px;
+    font-weight: 400;
+    margin: 12px 0 5px;
+}
+
+.yacht-caption p {
+    color: rgba(216,211,201,.75);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.yacht-loading {
+    position: absolute;
+    bottom: 22px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 9px;
+    letter-spacing: .2em;
+    color: var(--lv-champagne);
+    transition: opacity .5s;
+}
+
+.yacht-loading.hidden {
+    opacity: 0;
+}
+
+.yacht-scroll-space {
+    height: 380vh;
+}
+
+@media(max-width: 760px) {
+    .yacht-intro {
+        left: 24px;
+        right: 24px;
+        top: 15%;
+    }
+
+    .yacht-intro h2 {
+        font-size: 48px;
+    }
+
+    .yacht-caption {
+        left: 24px;
+        right: 24px;
+        bottom: 9%;
+        text-align: left;
+    }
+
+    .yacht-scroll-space {
+        height: 300vh;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    .yacht-experience *,
+    .yacht-experience *::before,
+    .yacht-experience *::after {
+        transition-duration: .01ms !important;
+    }
+}
+
+/* ==========================================
+   DIBNAH - VIDEO CINEMATIC INTEGRATION
+   ========================================== */
+
+.yacht-stage {
+    background: #101214;
+}
+
+.yacht-video {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    background: #101214;
+}
+
+#yacht-canvas {
+    visibility: hidden;
+}
+
+.yacht-overlay {
+    z-index: 1;
+}
+
+.yacht-intro,
+.yacht-caption,
+.yacht-loading {
+    z-index: 2;
+}
+
+@media (max-width: 760px) {
+    .yacht-video {
+        object-fit: contain;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .yacht-video {
+        animation: none;
+    }
+}
+/* DIBNAH - SCROLL VIDEO CONTROL */
+.yacht-scroll-space {
+    height: 180vh;
+}
+
+.yacht-video {
+    pointer-events: none;
+    object-fit: contain;
+}
+
+#yacht-canvas {
+    display: none !important;
+}
+
+@media (max-width: 760px) {
+    .yacht-scroll-space {
+        height: 150vh;
+    }
+}
+/* DIBNAH - PERCURSO CINEMATOGRAFICO LENTO */
+.yacht-scroll-space {
+    height: 420vh !important;
+}
+
+.yacht-video {
+    pointer-events: none;
+}
+
+@media (max-width: 760px) {
+    .yacht-scroll-space {
+        height: 340vh !important;
+    }
+}
+/* ==========================================
+   DIBNAH - OTIMIZACAO FINAL DE VIDEO
+   ========================================== */
+
+.yacht-experience {
+    position: relative;
+    isolation: isolate;
+    background: #101214;
+}
+
+.yacht-stage {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    min-height: 600px;
+    overflow: hidden;
+    background: #101214;
+}
+
+.yacht-video {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    pointer-events: none;
+    background: #101214;
+}
+
+.yacht-scroll-space {
+    height: 420vh !important;
+}
+
+#yacht-canvas {
+    display: none !important;
+    visibility: hidden !important;
+}
+
+.yacht-overlay {
+    z-index: 1;
+    pointer-events: none;
+}
+
+.yacht-intro,
+.yacht-caption,
+.yacht-loading {
+    z-index: 2;
+}
+
+@media (max-width: 760px) {
+    .yacht-scroll-space {
+        height: 340vh !important;
+    }
+
+    .yacht-video {
+        object-fit: contain;
+    }
+}
+
+/* DIBNAH - SISTEMA DE FRAMES POR CANVAS */
+#yacht-canvas {
+    display: block !important;
+    visibility: visible !important;
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    pointer-events: none;
+    background: #101214;
+}
+
+#yacht-video {
+    display: none !important;
+}
+
+.yacht-overlay {
+    z-index: 1;
+}
+
+.yacht-intro,
+.yacht-caption,
+.yacht-loading {
+    z-index: 2;
+}

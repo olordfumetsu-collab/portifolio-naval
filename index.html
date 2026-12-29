@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101214">
+    <meta name="description" content="Leandro Vargas — Tecnologia, modelagem 3D, programação e desenvolvimento técnico de projetos.">
+    <title>Leandro Vargas | Marine Digital Design &amp; Technical Development</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/yacht-experience.css">
+    <link rel="stylesheet" href="css/portfolio-refinement.css">
+</head>
+
+<body>
+
+<header class="header">
+    <a href="#home" class="logo" aria-label="Leandro Vargas - Início">LV<span>.</span></a>
+
+    <nav aria-label="Navegação principal">
+        <a href="#about" data-i18n="nav_about">Sobre</a>
+        <a href="#projects" data-i18n="nav_projects">Projetos</a>
+        <a href="#engineering" data-i18n="nav_skills">Competencias</a>
+        <a href="#process" data-i18n="nav_process">Processo</a>
+        <a href="#contact" data-i18n="nav_contact">Contato</a>
+    </nav>
+
+    <div class="language-menu" id="language-menu">
+    <button class="language-toggle" id="language-toggle" type="button"
+        aria-label="Selecionar idioma" aria-haspopup="true"
+        aria-expanded="false" aria-controls="language-options"><img class="language-flag" src="assets/images/flags/br.svg" alt=""><span class="language-current-code">PT</span><span class="language-chevron">&#9662;</span></button>
+    <div class="language-options" id="language-options" hidden>
+        <button type="button" data-language="pt"><img class="language-flag" src="assets/images/flags/br.svg" alt=""> Português</button>
+        <button type="button" data-language="en"><img class="language-flag" src="assets/images/flags/us.svg" alt=""> English</button>
+        <button type="button" data-language="it"><img class="language-flag" src="assets/images/flags/it.svg" alt=""> Italiano</button>
+    </div>
+</div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="eyebrow" data-i18n="hero_eyebrow">
+            MARINE DIGITAL DESIGN & TECHNICAL DEVELOPMENT
+        </p>
+
+        <h1>LEANDRO<br><span>VARGAS.</span></h1>
+
+        <p class="hero-description" data-i18n="hero_description">Tecnologia, modelagem 3D, programação e desenvolvimento técnico aplicados à criação e ao desenvolvimento de projetos.</p>
+
+        <div class="hero-actions">
+            <a href="#projects" class="btn-primary" data-i18n="hero_button_1">
+                EXPLORAR PROJETOS
+            </a>
+            <a href="#about" class="btn-secondary" data-i18n="hero_button_2">
+                CONHECER PERFIL
+            </a>
+        </div>
+    </div>
+
+    <div class="hero-caption" data-i18n="hero_caption">TECNOLOGIA. DESIGN. DESENVOLVIMENTO.</div>
+</section>
+
+<!-- EXPERIENCIA CINEMATOGRAFICA ORIGINAL PRESERVADA -->
+<section class="yacht-experience" id="yacht-experience">
+    <div class="yacht-stage">
+
+        <video
+            id="yacht-video"
+            class="yacht-video"
+            muted
+            playsinline
+            preload="auto"
+            aria-label="Apresentação cinematográfica do projeto LV28">
+            <source src="assets/videos/DIBNAH_CINEMATIC.mp4" type="video/mp4">
+        </video>
+
+        <canvas id="yacht-canvas"
+            aria-label="Visualização tridimensional de uma embarcação"></canvas>
+
+        <div class="yacht-overlay"></div>
+
+        <div class="yacht-intro">
+            <p class="yacht-label">LV / MARINE DIGITAL EXPERIENCE</p>
+            <h2><span data-i18n="yacht_title_1">Crafted for</span><br><em data-i18n="yacht_title_2">the sea.</em></h2>
+
+            <p data-i18n="yacht_intro">Uma apresentação visual do LV28, integrando concepção naval, modelagem tridimensional, componentes e desenvolvimento técnico.</p>
+
+            <div class="yacht-scroll">
+                <span></span>
+                <span data-i18n="yacht_scroll">SCROLL TO EXPLORE</span>
+            </div>
+        </div>
+
+        <div class="yacht-caption">
+            <span id="yacht-number">01 / 05</span>
+            <h3 id="yacht-title">LV28 — Conceito</h3>
+            <p id="yacht-description">Apresentação da concepção e identidade da embarcação.</p>
+        </div>
+
+        <div class="yacht-loading" id="yacht-loading" data-i18n="yacht_loading">
+            PREPARING EXPERIENCE
+        </div>
+    </div>
+
+    <div class="yacht-scroll-space" aria-hidden="true"></div>
+</section>
+
+<!-- SOBRE -->
+<section class="section about-section" id="about">
+    <p class="eyebrow" data-i18n="about_eyebrow">01 / ABOUT</p>
+
+    <div class="about-layout">
+
+        <div class="profile-visual">
+            <div class="profile-photo" id="profile-photo">
+                <span class="profile-monogram">LV</span>
+                <img
+                    src="assets/images/leandro-vargas.jpg"
+                    alt="Leandro Vargas"
+                    id="profile-image">
+                <span class="photo-caption" data-i18n="photo_caption">
+                    LEANDRO VARGAS
+                </span>
+            </div>
+        </div>
+
+        <div class="about-copy">
+            <h2 data-i18n="about_title">Tecnologia como base. Desenvolvimento como direção.</h2>
+
+            <p data-i18n="about_p1">Sou Leandro Vargas, profissional de tecnologia com experiência em infraestrutura, suporte, sistemas e programação. Ao longo da minha trajetória, desenvolvi uma visão integrada entre tecnologia, resolução de problemas e desenvolvimento de soluções.</p>
+
+            <p data-i18n="about_p2">Minha experiência também abrange modelagem 3D e desenvolvimento visual, áreas nas quais trabalho na concepção e representação de projetos. Tenho ampliado continuamente minha atuação para o desenvolvimento técnico no setor naval, integrando desenho técnico, CAD/CAM, componentes e processos de fabricação digital.</p>
+
+            <p data-i18n="about_p3">Meu trabalho conecta conhecimento tecnológico, precisão técnica e desenvolvimento de projetos, com especial atenção às possibilidades de aplicação da modelagem tridimensional e das tecnologias de fabricação no universo náutico.</p>
+
+            <p class="note" data-i18n="about_note">Desenvolvimento profissional contínuo, pesquisa técnica e projetos autorais.</p>
+        </div>
+    </div>
+</section>
+
+<!-- PROJETOS -->
+<section class="section projects" id="projects">
+    <p class="eyebrow" data-i18n="projects_eyebrow">02 / SELECTED WORK</p>
+
+    <h2 data-i18n="projects_title">Projetos & Desenvolvimento</h2>
+
+    <p class="section-intro" data-i18n="projects_intro">Projetos que conectam tecnologia, modelagem tridimensional, design e desenvolvimento técnico.</p>
+
+    <div class="project-grid">
+
+        <article class="project-card">
+            <div class="project-number" data-i18n="project_num_1">PROJECT 01</div>
+            <h3 data-i18n="project_1_title">LV28 — Desenvolvimento de Embarcação</h3>
+
+            <p data-i18n="project_1">Projeto autoral de uma embarcação de 28 pés, inspirado em referências estéticas e soluções de design presentes em modelos da Azimut. Envolve pesquisa e desenvolvimento naval, concepção e design, modelagem 3D, desenvolvimento de componentes e desenho técnico. Integra estudos de CAD/CAM, processos de fabricação, desenvolvimento CNC e análise das possibilidades de aplicação do projeto.</p>
+
+            <span data-i18n="project_1_tag">PROJETO AUTORAL / PESQUISA E DESENVOLVIMENTO</span>
+        
+<div class="project-carousel" data-project-carousel="lv28">
+    <div class="project-carousel-viewport">
+        <div class="project-carousel-track">
+            <div class="project-carousel-slide is-active" aria-hidden="false">
+                <span class="carousel-index">01 / 03</span>
+                <span class="carousel-placeholder" data-i18n="carousel_lv28_1"></span>
+            </div>
+            <div class="project-carousel-slide" aria-hidden="true">
+                <span class="carousel-index">02 / 03</span>
+                <span class="carousel-placeholder" data-i18n="carousel_lv28_2"></span>
+            </div>
+            <div class="project-carousel-slide" aria-hidden="true">
+                <span class="carousel-index">03 / 03</span>
+                <span class="carousel-placeholder" data-i18n="carousel_lv28_3"></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-carousel-controls">
+        <button type="button" data-carousel-prev data-i18n="carousel_prev">Anterior</button>
+        <div class="project-carousel-dots">
+            <button type="button" class="is-active" data-carousel-go="0">01</button>
+            <button type="button" data-carousel-go="1">02</button>
+            <button type="button" data-carousel-go="2">03</button>
+        </div>
+        <button type="button" data-carousel-next data-i18n="carousel_next">Próxima</button>
+    </div>
+</div>
+</article>
+
+        <article class="project-card">
+            <div class="project-number" data-i18n="project_num_2">PROJECT 02</div>
+            <h3 data-i18n="project_2_title">Mobiliário Náutico</h3>
+
+            <p data-i18n="project_2">Desenvolvimento de soluções de mobiliário para interiores de embarcações, contemplando concepção, modelagem tridimensional, detalhamento de componentes e documentação técnica, considerando integração, funcionalidade e possibilidades de fabricação.</p>
+
+            <span data-i18n="project_2_tag">DESIGN / MODELAGEM 3D / DESENVOLVIMENTO TÉCNICO</span>
+        
+<div class="project-carousel" data-project-carousel="furniture">
+    <div class="project-carousel-viewport">
+        <div class="project-carousel-track">
+            <div class="project-carousel-slide is-active" aria-hidden="false">
+                <span class="carousel-index">01 / 03</span>
+                <span class="carousel-placeholder" data-i18n="carousel_furniture_1"></span>
+            </div>
+            <div class="project-carousel-slide" aria-hidden="true">
+                <span class="carousel-index">02 / 03</span>
+                <span class="carousel-placeholder" data-i18n="carousel_furniture_2"></span>
+            </div>
+            <div class="project-carousel-slide" aria-hidden="true">
+                <span class="carousel-index">03 / 03</span>
+                <span class="carousel-placeholder" data-i18n="carousel_furniture_3"></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-carousel-controls">
+        <button type="button" data-carousel-prev data-i18n="carousel_prev">Anterior</button>
+        <div class="project-carousel-dots">
+            <button type="button" class="is-active" data-carousel-go="0">01</button>
+            <button type="button" data-carousel-go="1">02</button>
+            <button type="button" data-carousel-go="2">03</button>
+        </div>
+        <button type="button" data-carousel-next data-i18n="carousel_next">Próxima</button>
+    </div>
+</div>
+</article>
+
+        <article class="project-card project-card-featured">
+            <div class="project-number" data-i18n="project_num_3">PROJECT 03</div>
+            <h3 data-i18n="project_3_title">Desenvolvimento e Usinagem CNC</h3>
+
+            <p data-i18n="project_3">Estudos de desenvolvimento de componentes técnicos, desenho dimensional e preparação de processos CAD/CAM, explorando a relação entre modelagem, documentação técnica e fabricação por usinagem CNC.</p>
+
+            <span data-i18n="project_3_tag">CAD/CAM / DESENHO TÉCNICO / CNC</span>
+        
+<div class="project-carousel" data-project-carousel="cnc">
+    <div class="project-carousel-viewport">
+        <div class="project-carousel-track">
+            <div class="project-carousel-slide is-active" aria-hidden="false">
+                <span class="carousel-index">01 / 03</span>
+                <span class="carousel-placeholder" data-i18n="carousel_cnc_1"></span>
+            </div>
+            <div class="project-carousel-slide" aria-hidden="true">
+                <span class="carousel-index">02 / 03</span>
+                <span class="carousel-placeholder" data-i18n="carousel_cnc_2"></span>
+            </div>
+            <div class="project-carousel-slide" aria-hidden="true">
+                <span class="carousel-index">03 / 03</span>
+                <span class="carousel-placeholder" data-i18n="carousel_cnc_3"></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-carousel-controls">
+        <button type="button" data-carousel-prev data-i18n="carousel_prev">Anterior</button>
+        <div class="project-carousel-dots">
+            <button type="button" class="is-active" data-carousel-go="0">01</button>
+            <button type="button" data-carousel-go="1">02</button>
+            <button type="button" data-carousel-go="2">03</button>
+        </div>
+        <button type="button" data-carousel-next data-i18n="carousel_next">Próxima</button>
+    </div>
+</div>
+</article>
+
+    </div>
+</section>
+
+<!-- COMPETENCIAS -->
+<section class="section" id="engineering">
+    <p class="eyebrow" data-i18n="skills_eyebrow">
+        03 / TECHNICAL INTERESTS
+    </p>
+
+    <h2 data-i18n="skills_title">Tecnologia, design e desenvolvimento técnico.</h2>
+
+    <p class="section-intro" data-i18n="skills_intro">Competências que conectam experiência em tecnologia, desenvolvimento tridimensional e aplicação de processos técnicos em projetos.</p>
+
+    <div class="skills">
+        <div data-i18n="skill_1">01 — MODELAGEM 3D</div>
+        <div data-i18n="skill_2">02 — PROGRAMAÇÃO E DESENVOLVIMENTO</div>
+        <div data-i18n="skill_3">03 — DESENHO TÉCNICO</div>
+        <div data-i18n="skill_4">04 — CAD / CAM</div>
+        <div data-i18n="skill_5">05 — DESENVOLVIMENTO CNC</div>
+        <div data-i18n="skill_6">06 — PESQUISA E DESENVOLVIMENTO NAVAL</div>
+    </div>
+
+    <p class="note" data-i18n="skills_note">
+        Desenvolvimento profissional contínuo, pesquisa técnica e projetos autorais.
+    </p>
+</section>
+
+<!-- PROCESSO -->
+<section class="section process-section" id="process">
+    <p class="eyebrow" data-i18n="process_eyebrow">
+        04 / DEVELOPMENT PROCESS
+    </p>
+
+    <h2 data-i18n="process_title">Da pesquisa à aplicação.</h2>
+
+    <div class="process-grid">
+
+        <article>
+            <span>01</span>
+            <h3 data-i18n="process_1_title">Pesquisa</h3>
+            <p data-i18n="process_1">Análise da proposta, referências, requisitos e possibilidades de desenvolvimento.</p>
+        </article>
+
+        <article>
+            <span>02</span>
+            <h3 data-i18n="process_2_title">Desenvolvimento</h3>
+            <p data-i18n="process_2">Criação de modelos, soluções visuais e organização dos elementos técnicos.</p>
+        </article>
+
+        <article>
+            <span>03</span>
+            <h3 data-i18n="process_3_title">Validacao</h3>
+            <p data-i18n="process_3">Revisão de dimensões, proporções, estrutura e consistência das soluções desenvolvidas.</p>
+        </article>
+
+        <article>
+            <span>04</span>
+            <h3 data-i18n="process_4_title">Apresentacao</h3>
+            <p data-i18n="process_4">Organização técnica e comunicação das etapas e dos resultados do projeto.</p>
+        </article>
+
+    </div>
+</section>
+
+<!-- CONTATO -->
+<section class="section contact" id="contact">
+    <p class="eyebrow" data-i18n="contact_eyebrow">05 / CONTACT</p>
+
+    <h2 data-i18n="contact_title">Vamos conversar?</h2>
+
+    <p data-i18n="contact_text">Aberto a conversas profissionais, colaborações e oportunidades relacionadas à tecnologia, modelagem 3D e desenvolvimento técnico de projetos.</p>
+
+    <p class="contact-location" data-i18n="contact_location">SANTA CATARINA — BRASIL</p>
+
+    <div class="contact-links" aria-label="Canais de contato">
+        <a class="contact-link" href="https://www.linkedin.com/in/lord-okami/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="contact-link" href="https://wa.me/5548988067773?text=Ol%C3%A1%21%20Vim%20pelo%20portf%C3%B3lio%20Azimut%20e%20gostaria%20de%20conversar%20sobre%20seus%20projetos%20e%20poss%C3%ADveis%20oportunidades%20de%20colabora%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a class="contact-link" href="mailto:olordfumetsu@gmail.com">E-mail</a>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <span>LEANDRO VARGAS</span>
+    <span data-i18n="footer_descriptor">MARINE DIGITAL DESIGN & TECHNICAL DEVELOPMENT</span>
+    <span>© 2026</span>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/hero-transition.js" defer></script>
+<script src="js/yacht-video-scroll.js" defer></script>
+<script src="js/language-switch.js" defer></script>
+
+<script src="js/project-carousels.js" defer></script>
+    <script src="js/project-carousel-images.js" defer></script>
+</body>
+</html>
+
+
+
+
